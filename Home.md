@@ -1,1 +1,3 @@
-Welcome to the s wiki!
+s documentation
+
+[Overrides](https://github.com/Alvinn8/s/wiki/Overrides)
